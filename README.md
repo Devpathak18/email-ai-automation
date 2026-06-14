@@ -29,4 +29,4 @@ https://www.loom.com/share/72ba6abfdcc44288b8d2ca59463c1ca6
 
 ## 👤 Built By
 **Dev Pathak** — B.Tech CSBS, Jain University Bangalore  
-[LinkedIn Profile Link]
+https://www.linkedin.com/in/devpathak18/
